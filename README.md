@@ -1,8 +1,6 @@
-
-<H3>ENTER YOUR NAME</H3>
-<H3>ENTER YOUR REGISTER NO.</H3>
+<H3>Peddepi Yeswanth</H3>
+<H3>212224040234</H3>
 <H3>EX. NO.4</H3>
-<H3>DATE:</H3>
 <H1 ALIGN =CENTER>Implementation of MLP with Backpropagation for Multiclassification</H1>
 <H3>Aim:</H3>
 To implement a Multilayer Perceptron for Multi classification
@@ -58,69 +56,3 @@ Error Signal
    *Propagates backward through the network neuron
    
    *Involves error dependent function in one way or the other
-   
-Each hidden neuron or output neuron of MLP is designed to perform two computations:
-
-The computation of the function signal appearing at the output of a neuron which is expressed as a continuous non-linear function of the input signal and synaptic weights associated with that neuron
-
-The computation of an estimate of the gradient vector is needed for the backward pass through the network
-
-TWO PASSES OF COMPUTATION:
-
-In the forward pass:
-
-•       Synaptic weights remain unaltered
-
-•       Function signal are computed neuron by neuron
-
-•       Function signal of jth neuron is
-            ![image](https://user-images.githubusercontent.com/112920679/198814313-2426b3a2-5b8f-489e-af0a-674cc85bd89d.png)
-            ![image](https://user-images.githubusercontent.com/112920679/198814328-1a69a3cd-7e02-4829-b773-8338ac8dcd35.png)
-            ![image](https://user-images.githubusercontent.com/112920679/198814339-9c9e5c30-ac2d-4f50-910c-9732f83cabe4.png)
-
-
-
-If jth neuron is output neuron, the m=mL  and output of j th neuron is
-               ![image](https://user-images.githubusercontent.com/112920679/198814349-a6aee083-d476-41c4-b662-8968b5fc9880.png)
-
-Forward phase begins with in the first hidden layer and end by computing ej(n) in the output layer
-![image](https://user-images.githubusercontent.com/112920679/198814353-276eadb5-116e-4941-b04e-e96befae02ed.png)
-
-
-In the backward pass,
-
-•       It starts from the output layer by passing error signal towards leftward layer neurons to compute local gradient recursively in each neuron
-
-•        it changes the synaptic weight by delta rule
-
-![image](https://user-images.githubusercontent.com/112920679/198814362-05a251fd-fceb-43cd-867b-75e6339d870a.png)
-
-<H3>Algorithm:</H3>
-
-1. Import the necessary libraries of python.
-
-2. After that, create a list of attribute names in the dataset and use it in a call to the read_csv() function of the pandas library along with the name of the CSV file containing the dataset.
-
-3. Divide the dataset into two parts. While the first part contains the first four columns that we assign in the variable x. Likewise, the second part contains only the last column that is the class label. Further, assign it to the variable y.
-
-4. Call the train_test_split() function that further divides the dataset into training data and testing data with a testing data size of 20%.
-Normalize our dataset. 
-
-5. In order to do that we call the StandardScaler() function. Basically, the StandardScaler() function subtracts the mean from a feature and scales it to the unit variance.
-
-6. Invoke the MLPClassifier() function with appropriate parameters indicating the hidden layer sizes, activation function, and the maximum number of iterations.
-
-7. In order to get the predicted values we call the predict() function on the testing data set.
-
-8. Finally, call the functions confusion_matrix(), and the classification_report() in order to evaluate the performance of our classifier.
-
-<H3>Program:</H3> 
-
-Insert your code here
-
-<H3>Output:</H3>
-
-Show your results here
-
-<H3>Result:</H3>
-Thus, MLP is implemented for multi-classification using python.
